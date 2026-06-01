@@ -19,5 +19,5 @@ class FileUpload:
 
     def upload_to(self, instance, filename):
         filename, ext = os.path.splitext(filename)
-        return f'media/{self.dir}/{self.prefix}/{uuid4()}{ext}'
+        return f'{self.dir}/{self.prefix}/{uuid4()}{ext}'
     

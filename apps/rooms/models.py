@@ -20,7 +20,8 @@ class Room(models.Model):
     room_name = models.CharField(max_length=50)
     description = models.TextField(null=True, blank=True)
     img_upload = FileUpload('images', 'room')  
-    main_img = models.ImageField(upload_to=img_upload.upload_to, null=True, blank=True)
+    # main_img = models.ImageField(upload_to=img_upload.upload_to, null=True, blank=True)
+    main_image =models.URLField()
     price = models.PositiveBigIntegerField()
     add_percentage = models.IntegerField(blank=True, default=0) 
     room_styles = models.ForeignKey(roomStyles, on_delete=models.SET_NULL, null=True)
@@ -38,7 +39,8 @@ class Room(models.Model):
 class roomGallery(models.Model):
     room = models.ForeignKey(Room, on_delete=models.CASCADE, related_name='room_gallery')
     room_upload = FileUpload('images', 'room')  
-    room_img = models.ImageField(upload_to=room_upload.upload_to, null=True, blank=True)
+    # room_img = models.ImageField(upload_to=room_upload.upload_to, null=True, blank=True)
+    room_img =models.URLField()
     is_active = models.BooleanField(default=False,)
     order = models.PositiveSmallIntegerField( help_text="Sort images for display", null=True, blank=True)
     
