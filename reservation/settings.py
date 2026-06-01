@@ -18,8 +18,11 @@ SECRET_KEY = 'django-insecure-i9f=2nwcs^7kqold3c9&e&aoavc=ktwl2&r3613*n#)4k^!i_2
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ['127.0.0.1', 'localhost','gotrip.api.rashin-web-dev.com', 'http://127.0.0.1:8000/','http://gotrip.api.rashin-web-dev.com/']
-
+# ALLOWED_HOSTS = ['127.0.0.1', 'localhost','gotrip.api.rashin-web-dev.com', 'http://127.0.0.1:8000/','http://gotrip.api.rashin-web-dev.com/']
+ALLOWED_HOSTS = os.environ.get(
+    "ALLOWED_HOSTS",
+    ""
+).split(",")
 
 # Application definition
 
