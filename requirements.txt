@@ -2,6 +2,9 @@ asgiref==3.7.2
 certifi==2023.7.22
 charset-normalizer==3.2.0
 Django==4.2.4
+whitenoise
+psycopg[binary]
+dj-database-url
 django-admin-decorators==0.1
 django-filter==23.2
 django-jazzmin==2.6.0

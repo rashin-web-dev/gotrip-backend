@@ -49,6 +49,7 @@ INSTALLED_APPS = [
 MIDDLEWARE = [
     'corsheaders.middleware.CorsMiddleware',
     'django.middleware.security.SecurityMiddleware',
+    'whitenoise.middleware.WhiteNoiseMiddleware',
     'django.contrib.sessions.middleware.SessionMiddleware',
     'django.middleware.common.CommonMiddleware',
     'django.middleware.csrf.CsrfViewMiddleware',
@@ -140,17 +141,26 @@ SESSION_COOKIE_SECURE = False
 #         'OPTIONS': {'init_command': "SET sql_mode='STRICT_TRANS_TABLES'" ,"use_pure": True},
 #     }
 # }
-DATABASES = {
-        'default': {
-            'ENGINE': 'django.db.backends.mysql',
-            'NAME': 'gotrip',
-            'USER': 'rashin3',
-            'PASSWORD': 'Rashin@12345',
-            'HOST': '127.0.0.1',  # MUST BE 127.0.0.1, NOT 'localhost'
-            'PORT': '3306',
-        }
-    }
+# DATABASES = {
+#         'default': {
+#             'ENGINE': 'django.db.backends.mysql',
+#             'NAME': 'gotrip',
+#             'USER': 'rashin3',
+#             'PASSWORD': 'Rashin@12345',
+#             'HOST': '127.0.0.1',  # MUST BE 127.0.0.1, NOT 'localhost'
+#             'PORT': '3306',
+#         }
+#     }
 
+
+
+import dj_database_url
+
+DATABASES = {
+    "default": dj_database_url.config(
+        default=os.environ.get("DATABASE_URL")
+    )
+}
 
 
 # CORS HEADERS
