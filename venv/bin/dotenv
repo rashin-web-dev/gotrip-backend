@@ -1,0 +1,8 @@
+#!/bin/sh
+'''exec' "/mnt/backup-7.4.2025_09-14-09_cp60008 (2)/backup-7.4.2025_09-14-09_cp60008/homedir/gotrip.api.rashin-web-dev.com/venv/bin/python" "$0" "$@"
+' '''
+import sys
+from dotenv.__main__ import cli
+if __name__ == '__main__':
+    sys.argv[0] = sys.argv[0].removesuffix('.exe')
+    sys.exit(cli())

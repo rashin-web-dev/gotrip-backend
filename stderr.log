@@ -1,0 +1,1776 @@
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][3728890] Child process with pid: 3728901 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][3728904] Child process with pid: 3728917 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][3728904] Child process with pid: 3728967 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][3728904] Child process with pid: 3728969 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][3728904] Child process with pid: 3728988 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][3728904] Child process with pid: 3728993 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][3752052] Child process with pid: 3752059 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][3752052] Child process with pid: 3752090 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][3787513] Child process with pid: 3787540 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][3787513] Child process with pid: 3787624 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][3794947] Child process with pid: 3794998 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][3805392] Child process with pid: 3805400 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][3805392] Child process with pid: 3805402 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][3805392] Child process with pid: 3805422 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][3805392] Child process with pid: 3805431 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][3807190] Child process with pid: 3807258 was killed by signal: 15, core dumped: no
+[UID:1497][3807190] Child process with pid: 3807259 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][3881658] Child process with pid: 3881666 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][3902507] Child process with pid: 3902510 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][3902517] Child process with pid: 3902523 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][3902507] Child process with pid: 3902530 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][3902517] Child process with pid: 3902531 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][4014449] Child process with pid: 4014465 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][4014449] Child process with pid: 4014475 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][4181630] Child process with pid: 4181633 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][21945] Child process with pid: 21985 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][191673] Child process with pid: 191676 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][191673] Child process with pid: 192510 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][228696] Child process with pid: 228699 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][322387] Child process with pid: 322395 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][442579] Child process with pid: 442592 was killed by signal: 15, core dumped: no
+[UID:1497][442579] Child process with pid: 442591 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][442579] Child process with pid: 442616 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][442579] Child process with pid: 442617 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][442579] Child process with pid: 442655 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][442579] Child process with pid: 442656 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][442579] Child process with pid: 446337 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][442579] Child process with pid: 446458 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][442579] Child process with pid: 446463 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][442579] Child process with pid: 446583 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][469198] Child process with pid: 469229 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][478266] Child process with pid: 478272 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][715238] Child process with pid: 715255 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][756175] Child process with pid: 756183 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][791330] Child process with pid: 791340 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][1066000] Child process with pid: 1066004 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][1080056] Child process with pid: 1080059 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][1612122] Child process with pid: 1612129 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][1698516] Child process with pid: 1698523 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][1760172] Child process with pid: 1760176 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][1760172] Child process with pid: 1760177 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][1777584] Child process with pid: 1777589 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][1777584] Child process with pid: 1777590 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][1777584] Child process with pid: 1777813 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 12, in <module>
+    from django.core.wsgi import get_wsgi_application
+ModuleNotFoundError: No module named 'django'
+[UID:1497][1777584] Child process with pid: 1777816 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/backends/mysql/base.py", line 15, in <module>
+    import MySQLdb as Database
+ModuleNotFoundError: No module named 'MySQLdb'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 116, in populate
+    app_config.import_models()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/config.py", line 269, in import_models
+    self.models_module = import_module(models_module_name)
+  File "/opt/alt/python310/lib64/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/contrib/auth/models.py", line 3, in <module>
+    from django.contrib.auth.base_user import AbstractBaseUser, BaseUserManager
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/contrib/auth/base_user.py", line 57, in <module>
+    class AbstractBaseUser(models.Model):
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/models/base.py", line 143, in __new__
+    new_class.add_to_class("_meta", Options(meta, app_label))
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/models/base.py", line 371, in add_to_class
+    value.contribute_to_class(cls, name)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/models/options.py", line 243, in contribute_to_class
+    self.db_table, connection.ops.max_name_length()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/utils/connection.py", line 15, in __getattr__
+    return getattr(self._connections[self._alias], item)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/utils/connection.py", line 62, in __getitem__
+    conn = self.create_connection(alias)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/utils.py", line 193, in create_connection
+    backend = load_backend(db["ENGINE"])
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/utils.py", line 113, in load_backend
+    return import_module("%s.base" % backend_name)
+  File "/opt/alt/python310/lib64/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/backends/mysql/base.py", line 17, in <module>
+    raise ImproperlyConfigured(
+django.core.exceptions.ImproperlyConfigured: Error loading MySQLdb module.
+Did you install mysqlclient?
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1497][1797604] Child process with pid: 1797618 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1497][1797604] Child process with pid: 1797619 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/backends/mysql/base.py", line 15, in <module>
+    import MySQLdb as Database
+ModuleNotFoundError: No module named 'MySQLdb'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 116, in populate
+    app_config.import_models()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/config.py", line 269, in import_models
+    self.models_module = import_module(models_module_name)
+  File "/opt/alt/python310/lib64/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/contrib/auth/models.py", line 3, in <module>
+    from django.contrib.auth.base_user import AbstractBaseUser, BaseUserManager
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/contrib/auth/base_user.py", line 57, in <module>
+    class AbstractBaseUser(models.Model):
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/models/base.py", line 143, in __new__
+    new_class.add_to_class("_meta", Options(meta, app_label))
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/models/base.py", line 371, in add_to_class
+    value.contribute_to_class(cls, name)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/models/options.py", line 243, in contribute_to_class
+    self.db_table, connection.ops.max_name_length()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/utils/connection.py", line 15, in __getattr__
+    return getattr(self._connections[self._alias], item)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/utils/connection.py", line 62, in __getitem__
+    conn = self.create_connection(alias)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/utils.py", line 193, in create_connection
+    backend = load_backend(db["ENGINE"])
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/utils.py", line 113, in load_backend
+    return import_module("%s.base" % backend_name)
+  File "/opt/alt/python310/lib64/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/backends/mysql/base.py", line 17, in <module>
+    raise ImproperlyConfigured(
+django.core.exceptions.ImproperlyConfigured: Error loading MySQLdb module.
+Did you install mysqlclient?
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1497][1811204] Child process with pid: 1811218 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1497][1811204] Child process with pid: 1811220 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/backends/mysql/base.py", line 15, in <module>
+    import MySQLdb as Database
+ModuleNotFoundError: No module named 'MySQLdb'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 116, in populate
+    app_config.import_models()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/config.py", line 269, in import_models
+    self.models_module = import_module(models_module_name)
+  File "/opt/alt/python310/lib64/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/contrib/auth/models.py", line 3, in <module>
+    from django.contrib.auth.base_user import AbstractBaseUser, BaseUserManager
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/contrib/auth/base_user.py", line 57, in <module>
+    class AbstractBaseUser(models.Model):
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/models/base.py", line 143, in __new__
+    new_class.add_to_class("_meta", Options(meta, app_label))
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/models/base.py", line 371, in add_to_class
+    value.contribute_to_class(cls, name)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/models/options.py", line 243, in contribute_to_class
+    self.db_table, connection.ops.max_name_length()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/utils/connection.py", line 15, in __getattr__
+    return getattr(self._connections[self._alias], item)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/utils/connection.py", line 62, in __getitem__
+    conn = self.create_connection(alias)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/utils.py", line 193, in create_connection
+    backend = load_backend(db["ENGINE"])
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/utils.py", line 113, in load_backend
+    return import_module("%s.base" % backend_name)
+  File "/opt/alt/python310/lib64/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/backends/mysql/base.py", line 17, in <module>
+    raise ImproperlyConfigured(
+django.core.exceptions.ImproperlyConfigured: Error loading MySQLdb module.
+Did you install mysqlclient?
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1497][1832406] Child process with pid: 1832445 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1497][1832406] Child process with pid: 1832447 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1497][1832406] Child process with pid: 1832474 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1497][1832406] Child process with pid: 1832480 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1497][1832406] Child process with pid: 1832490 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1497][1832406] Child process with pid: 1832491 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1497][1832406] Child process with pid: 1832499 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1497][1832406] Child process with pid: 1832500 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/backends/mysql/base.py", line 15, in <module>
+    import MySQLdb as Database
+ModuleNotFoundError: No module named 'MySQLdb'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 116, in populate
+    app_config.import_models()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/config.py", line 269, in import_models
+    self.models_module = import_module(models_module_name)
+  File "/opt/alt/python310/lib64/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/contrib/auth/models.py", line 3, in <module>
+    from django.contrib.auth.base_user import AbstractBaseUser, BaseUserManager
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/contrib/auth/base_user.py", line 57, in <module>
+    class AbstractBaseUser(models.Model):
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/models/base.py", line 143, in __new__
+    new_class.add_to_class("_meta", Options(meta, app_label))
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/models/base.py", line 371, in add_to_class
+    value.contribute_to_class(cls, name)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/models/options.py", line 243, in contribute_to_class
+    self.db_table, connection.ops.max_name_length()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/utils/connection.py", line 15, in __getattr__
+    return getattr(self._connections[self._alias], item)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/utils/connection.py", line 62, in __getitem__
+    conn = self.create_connection(alias)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/utils.py", line 193, in create_connection
+    backend = load_backend(db["ENGINE"])
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/utils.py", line 113, in load_backend
+    return import_module("%s.base" % backend_name)
+  File "/opt/alt/python310/lib64/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/backends/mysql/base.py", line 17, in <module>
+    raise ImproperlyConfigured(
+django.core.exceptions.ImproperlyConfigured: Error loading MySQLdb module.
+Did you install mysqlclient?
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1497][1833299] Child process with pid: 1833314 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1497][1833299] Child process with pid: 1833321 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1497][1833299] Child process with pid: 1835905 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1497][1833299] Child process with pid: 1835908 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1497][1833299] Child process with pid: 1838996 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/backends/mysql/base.py", line 15, in <module>
+    import MySQLdb as Database
+ModuleNotFoundError: No module named 'MySQLdb'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 116, in populate
+    app_config.import_models()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/config.py", line 269, in import_models
+    self.models_module = import_module(models_module_name)
+  File "/opt/alt/python310/lib64/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/contrib/auth/models.py", line 3, in <module>
+    from django.contrib.auth.base_user import AbstractBaseUser, BaseUserManager
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/contrib/auth/base_user.py", line 57, in <module>
+    class AbstractBaseUser(models.Model):
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/models/base.py", line 143, in __new__
+    new_class.add_to_class("_meta", Options(meta, app_label))
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/models/base.py", line 371, in add_to_class
+    value.contribute_to_class(cls, name)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/models/options.py", line 243, in contribute_to_class
+    self.db_table, connection.ops.max_name_length()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/utils/connection.py", line 15, in __getattr__
+    return getattr(self._connections[self._alias], item)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/utils/connection.py", line 62, in __getitem__
+    conn = self.create_connection(alias)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/utils.py", line 193, in create_connection
+    backend = load_backend(db["ENGINE"])
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/utils.py", line 113, in load_backend
+    return import_module("%s.base" % backend_name)
+  File "/opt/alt/python310/lib64/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/backends/mysql/base.py", line 17, in <module>
+    raise ImproperlyConfigured(
+django.core.exceptions.ImproperlyConfigured: Error loading MySQLdb module.
+Did you install mysqlclient?
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 83, in populate
+Traceback (most recent call last):
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    raise RuntimeError("populate() isn't reentrant")
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+RuntimeError: populate() isn't reentrant
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    from reservation.wsgi import application
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 83, in populate
+    application = get_wsgi_application()
+    raise RuntimeError("populate() isn't reentrant")
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+RuntimeError: populate() isn't reentrant
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1497][1851917] Child process with pid: 1851931 was killed by signal: 15, core dumped: no
+[UID:1497][1851917] Child process with pid: 1851932 was killed by signal: 15, core dumped: no
+[UID:1497][1851917] Child process with pid: 1851933 was killed by signal: 15, core dumped: no
+[UID:1497][1851917] Child process with pid: 1851934 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1497][1851917] Child process with pid: 1851959 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1497][1851917] Child process with pid: 1852306 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 83, in populate
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1497][1851917] Child process with pid: 1852307 was killed by signal: 15, core dumped: no
+[UID:1497][1851917] Child process with pid: 1852308 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1497][1851917] Child process with pid: 1852309 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1497][1851917] Child process with pid: 1852318 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1497][1851917] Child process with pid: 1854787 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1497][1851917] Child process with pid: 1854812 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1497][1851917] Child process with pid: 1854889 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/backends/mysql/base.py", line 15, in <module>
+    import MySQLdb as Database
+ModuleNotFoundError: No module named 'MySQLdb'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 116, in populate
+    app_config.import_models()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/config.py", line 269, in import_models
+    self.models_module = import_module(models_module_name)
+  File "/opt/alt/python310/lib64/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/contrib/auth/models.py", line 3, in <module>
+    from django.contrib.auth.base_user import AbstractBaseUser, BaseUserManager
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/contrib/auth/base_user.py", line 57, in <module>
+    class AbstractBaseUser(models.Model):
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/models/base.py", line 143, in __new__
+    new_class.add_to_class("_meta", Options(meta, app_label))
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/models/base.py", line 371, in add_to_class
+    value.contribute_to_class(cls, name)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/models/options.py", line 243, in contribute_to_class
+    self.db_table, connection.ops.max_name_length()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/utils/connection.py", line 15, in __getattr__
+    return getattr(self._connections[self._alias], item)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/utils/connection.py", line 62, in __getitem__
+    conn = self.create_connection(alias)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/utils.py", line 193, in create_connection
+    backend = load_backend(db["ENGINE"])
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/utils.py", line 113, in load_backend
+    return import_module("%s.base" % backend_name)
+  File "/opt/alt/python310/lib64/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/backends/mysql/base.py", line 17, in <module>
+    raise ImproperlyConfigured(
+django.core.exceptions.ImproperlyConfigured: Error loading MySQLdb module.
+Did you install mysqlclient?
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 83, in populate
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 83, in populate
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+[UID:1497][1882600] Child process with pid: 1882617 was killed by signal: 15, core dumped: no
+    raise RuntimeError("populate() isn't reentrant")
+[UID:1497][1882600] Child process with pid: 1882618 was killed by signal: 15, core dumped: no
+RuntimeError: populate() isn't reentrant
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1497][1882600] Child process with pid: 1882619 was killed by signal: 15, core dumped: no
+[UID:1497][1882600] Child process with pid: 1882620 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1497][1882600] Child process with pid: 1882626 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/backends/mysql/base.py", line 15, in <module>
+    import MySQLdb as Database
+ModuleNotFoundError: No module named 'MySQLdb'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 116, in populate
+    app_config.import_models()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/config.py", line 269, in import_models
+    self.models_module = import_module(models_module_name)
+  File "/opt/alt/python310/lib64/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/contrib/auth/models.py", line 3, in <module>
+    from django.contrib.auth.base_user import AbstractBaseUser, BaseUserManager
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/contrib/auth/base_user.py", line 57, in <module>
+    class AbstractBaseUser(models.Model):
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/models/base.py", line 143, in __new__
+    new_class.add_to_class("_meta", Options(meta, app_label))
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/models/base.py", line 371, in add_to_class
+    value.contribute_to_class(cls, name)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/models/options.py", line 243, in contribute_to_class
+    self.db_table, connection.ops.max_name_length()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/utils/connection.py", line 15, in __getattr__
+    return getattr(self._connections[self._alias], item)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/utils/connection.py", line 62, in __getitem__
+    conn = self.create_connection(alias)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/utils.py", line 193, in create_connection
+    backend = load_backend(db["ENGINE"])
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/utils.py", line 113, in load_backend
+    return import_module("%s.base" % backend_name)
+  File "/opt/alt/python310/lib64/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/backends/mysql/base.py", line 17, in <module>
+    raise ImproperlyConfigured(
+django.core.exceptions.ImproperlyConfigured: Error loading MySQLdb module.
+Did you install mysqlclient?
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1497][1889036] Child process with pid: 1889049 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/backends/mysql/base.py", line 15, in <module>
+    import MySQLdb as Database
+ModuleNotFoundError: No module named 'MySQLdb'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 116, in populate
+    app_config.import_models()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/config.py", line 269, in import_models
+    self.models_module = import_module(models_module_name)
+  File "/opt/alt/python310/lib64/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/contrib/auth/models.py", line 3, in <module>
+    from django.contrib.auth.base_user import AbstractBaseUser, BaseUserManager
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/contrib/auth/base_user.py", line 57, in <module>
+    class AbstractBaseUser(models.Model):
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/models/base.py", line 143, in __new__
+    new_class.add_to_class("_meta", Options(meta, app_label))
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/models/base.py", line 371, in add_to_class
+    value.contribute_to_class(cls, name)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/models/options.py", line 243, in contribute_to_class
+    self.db_table, connection.ops.max_name_length()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/utils/connection.py", line 15, in __getattr__
+    return getattr(self._connections[self._alias], item)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/utils/connection.py", line 62, in __getitem__
+    conn = self.create_connection(alias)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/utils.py", line 193, in create_connection
+    backend = load_backend(db["ENGINE"])
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/utils.py", line 113, in load_backend
+    return import_module("%s.base" % backend_name)
+  File "/opt/alt/python310/lib64/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/backends/mysql/base.py", line 17, in <module>
+    raise ImproperlyConfigured(
+django.core.exceptions.ImproperlyConfigured: Error loading MySQLdb module.
+Did you install mysqlclient?
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1497][1895559] Child process with pid: 1895592 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/backends/mysql/base.py", line 15, in <module>
+    import MySQLdb as Database
+ModuleNotFoundError: No module named 'MySQLdb'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 116, in populate
+    app_config.import_models()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/config.py", line 269, in import_models
+    self.models_module = import_module(models_module_name)
+  File "/opt/alt/python310/lib64/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/contrib/auth/models.py", line 3, in <module>
+    from django.contrib.auth.base_user import AbstractBaseUser, BaseUserManager
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/contrib/auth/base_user.py", line 57, in <module>
+    class AbstractBaseUser(models.Model):
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/models/base.py", line 143, in __new__
+    new_class.add_to_class("_meta", Options(meta, app_label))
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/models/base.py", line 371, in add_to_class
+    value.contribute_to_class(cls, name)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/models/options.py", line 243, in contribute_to_class
+    self.db_table, connection.ops.max_name_length()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/utils/connection.py", line 15, in __getattr__
+    return getattr(self._connections[self._alias], item)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/utils/connection.py", line 62, in __getitem__
+    conn = self.create_connection(alias)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/utils.py", line 193, in create_connection
+    backend = load_backend(db["ENGINE"])
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/utils.py", line 113, in load_backend
+    return import_module("%s.base" % backend_name)
+  File "/opt/alt/python310/lib64/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/backends/mysql/base.py", line 17, in <module>
+    raise ImproperlyConfigured(
+django.core.exceptions.ImproperlyConfigured: Error loading MySQLdb module.
+Did you install mysqlclient?
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1497][2349632] Child process with pid: 2349658 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/backends/mysql/base.py", line 15, in <module>
+    import MySQLdb as Database
+ModuleNotFoundError: No module named 'MySQLdb'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 116, in populate
+    app_config.import_models()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/config.py", line 269, in import_models
+    self.models_module = import_module(models_module_name)
+  File "/opt/alt/python310/lib64/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/contrib/auth/models.py", line 3, in <module>
+    from django.contrib.auth.base_user import AbstractBaseUser, BaseUserManager
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/contrib/auth/base_user.py", line 57, in <module>
+    class AbstractBaseUser(models.Model):
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/models/base.py", line 143, in __new__
+    new_class.add_to_class("_meta", Options(meta, app_label))
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/models/base.py", line 371, in add_to_class
+    value.contribute_to_class(cls, name)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/models/options.py", line 243, in contribute_to_class
+    self.db_table, connection.ops.max_name_length()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/utils/connection.py", line 15, in __getattr__
+    return getattr(self._connections[self._alias], item)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/utils/connection.py", line 62, in __getitem__
+    conn = self.create_connection(alias)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/utils.py", line 193, in create_connection
+    backend = load_backend(db["ENGINE"])
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/utils.py", line 113, in load_backend
+    return import_module("%s.base" % backend_name)
+  File "/opt/alt/python310/lib64/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/backends/mysql/base.py", line 17, in <module>
+    raise ImproperlyConfigured(
+django.core.exceptions.ImproperlyConfigured: Error loading MySQLdb module.
+Did you install mysqlclient?
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+Traceback (most recent call last):
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    from reservation.wsgi import application
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+RuntimeError: populate() isn't reentrant
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1497][2606106] Child process with pid: 2606125 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1497][2606106] Child process with pid: 2606126 was killed by signal: 15, core dumped: no
+[UID:1497][2606106] Child process with pid: 2606127 was killed by signal: 15, core dumped: no
+[UID:1497][2606106] Child process with pid: 2606128 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1497][2606106] Child process with pid: 2606138 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/backends/mysql/base.py", line 15, in <module>
+    import MySQLdb as Database
+ModuleNotFoundError: No module named 'MySQLdb'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 116, in populate
+    app_config.import_models()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/config.py", line 269, in import_models
+    self.models_module = import_module(models_module_name)
+  File "/opt/alt/python310/lib64/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/contrib/auth/models.py", line 3, in <module>
+    from django.contrib.auth.base_user import AbstractBaseUser, BaseUserManager
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/contrib/auth/base_user.py", line 57, in <module>
+    class AbstractBaseUser(models.Model):
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/models/base.py", line 143, in __new__
+    new_class.add_to_class("_meta", Options(meta, app_label))
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/models/base.py", line 371, in add_to_class
+    value.contribute_to_class(cls, name)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/models/options.py", line 243, in contribute_to_class
+    self.db_table, connection.ops.max_name_length()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/utils/connection.py", line 15, in __getattr__
+    return getattr(self._connections[self._alias], item)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/utils/connection.py", line 62, in __getitem__
+    conn = self.create_connection(alias)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/utils.py", line 193, in create_connection
+    backend = load_backend(db["ENGINE"])
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/utils.py", line 113, in load_backend
+    return import_module("%s.base" % backend_name)
+  File "/opt/alt/python310/lib64/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/backends/mysql/base.py", line 17, in <module>
+    raise ImproperlyConfigured(
+django.core.exceptions.ImproperlyConfigured: Error loading MySQLdb module.
+Did you install mysqlclient?
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1497][2692407] Child process with pid: 2692415 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/backends/mysql/base.py", line 15, in <module>
+    import MySQLdb as Database
+ModuleNotFoundError: No module named 'MySQLdb'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 116, in populate
+    app_config.import_models()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/config.py", line 269, in import_models
+    self.models_module = import_module(models_module_name)
+  File "/opt/alt/python310/lib64/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/contrib/auth/models.py", line 3, in <module>
+    from django.contrib.auth.base_user import AbstractBaseUser, BaseUserManager
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/contrib/auth/base_user.py", line 57, in <module>
+    class AbstractBaseUser(models.Model):
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/models/base.py", line 143, in __new__
+    new_class.add_to_class("_meta", Options(meta, app_label))
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/models/base.py", line 371, in add_to_class
+    value.contribute_to_class(cls, name)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/models/options.py", line 243, in contribute_to_class
+    self.db_table, connection.ops.max_name_length()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/utils/connection.py", line 15, in __getattr__
+    return getattr(self._connections[self._alias], item)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/utils/connection.py", line 62, in __getitem__
+    conn = self.create_connection(alias)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/utils.py", line 193, in create_connection
+    backend = load_backend(db["ENGINE"])
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/utils.py", line 113, in load_backend
+    return import_module("%s.base" % backend_name)
+  File "/opt/alt/python310/lib64/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/backends/mysql/base.py", line 17, in <module>
+    raise ImproperlyConfigured(
+django.core.exceptions.ImproperlyConfigured: Error loading MySQLdb module.
+Did you install mysqlclient?
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1497][3072509] Child process with pid: 3072526 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/backends/mysql/base.py", line 15, in <module>
+    import MySQLdb as Database
+ModuleNotFoundError: No module named 'MySQLdb'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 116, in populate
+    app_config.import_models()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/config.py", line 269, in import_models
+    self.models_module = import_module(models_module_name)
+  File "/opt/alt/python310/lib64/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/contrib/auth/models.py", line 3, in <module>
+    from django.contrib.auth.base_user import AbstractBaseUser, BaseUserManager
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/contrib/auth/base_user.py", line 57, in <module>
+    class AbstractBaseUser(models.Model):
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/models/base.py", line 143, in __new__
+    new_class.add_to_class("_meta", Options(meta, app_label))
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/models/base.py", line 371, in add_to_class
+    value.contribute_to_class(cls, name)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/models/options.py", line 243, in contribute_to_class
+    self.db_table, connection.ops.max_name_length()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/utils/connection.py", line 15, in __getattr__
+    return getattr(self._connections[self._alias], item)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/utils/connection.py", line 62, in __getitem__
+    conn = self.create_connection(alias)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/utils.py", line 193, in create_connection
+    backend = load_backend(db["ENGINE"])
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/utils.py", line 113, in load_backend
+    return import_module("%s.base" % backend_name)
+  File "/opt/alt/python310/lib64/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/db/backends/mysql/base.py", line 17, in <module>
+    raise ImproperlyConfigured(
+django.core.exceptions.ImproperlyConfigured: Error loading MySQLdb module.
+Did you install mysqlclient?
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1497][3329830] Child process with pid: 3329864 was killed by signal: 15, core dumped: no
+Traceback (most recent call last):
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/passenger_wsgi.py", line 3, in <module>
+    from reservation.wsgi import application
+  File "/home/cp60008/gotrip.api.rashin-web-dev.com/reservation/wsgi.py", line 16, in <module>
+    application = get_wsgi_application()
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/core/wsgi.py", line 12, in get_wsgi_application
+    django.setup(set_prefix=False)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/__init__.py", line 24, in setup
+    apps.populate(settings.INSTALLED_APPS)
+  File "/home/cp60008/virtualenv/gotrip.api.rashin-web-dev.com/3.10/lib/python3.10/site-packages/django/apps/registry.py", line 83, in populate
+    raise RuntimeError("populate() isn't reentrant")
+RuntimeError: populate() isn't reentrant
+[UID:1497][3329830] Child process with pid: 3331756 was killed by signal: 15, core dumped: no
+/usr/local/lsws/fcgi-bin/lswsgi_wrapper: fork: retry: Resource temporarily unavailable
+/usr/local/lsws/fcgi-bin/lswsgi_wrapper: fork: retry: Resource temporarily unavailable
+/usr/local/lsws/fcgi-bin/lswsgi_wrapper: fork: retry: Resource temporarily unavailable
+/usr/local/lsws/fcgi-bin/lswsgi_wrapper: fork: retry: Resource temporarily unavailable
+/usr/local/lsws/fcgi-bin/lswsgi_wrapper: fork: Resource temporarily unavailable
+/usr/local/lsws/fcgi-bin/lswsgi_wrapper: fork: retry: Resource temporarily unavailable
+/usr/local/lsws/fcgi-bin/lswsgi_wrapper: fork: retry: Resource temporarily unavailable
+/usr/local/lsws/fcgi-bin/lswsgi_wrapper: fork: retry: Resource temporarily unavailable
+/usr/local/lsws/fcgi-bin/lswsgi_wrapper: fork: retry: Resource temporarily unavailable
+/usr/local/lsws/fcgi-bin/lswsgi_wrapper: fork: Resource temporarily unavailable
+/usr/local/lsws/fcgi-bin/lswsgi_wrapper: fork: retry: Resource temporarily unavailable
+/usr/local/lsws/fcgi-bin/lswsgi_wrapper: fork: retry: Resource temporarily unavailable
+/usr/local/lsws/fcgi-bin/lswsgi_wrapper: fork: retry: Resource temporarily unavailable
+/usr/local/lsws/fcgi-bin/lswsgi_wrapper: fork: retry: Resource temporarily unavailable

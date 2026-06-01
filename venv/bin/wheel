@@ -1,0 +1,10 @@
+#!/bin/sh
+'''exec' "/mnt/backup-7.4.2025_09-14-09_cp60008 (2)/backup-7.4.2025_09-14-09_cp60008/homedir/gotrip.api.rashin-web-dev.com/venv/bin/python" "$0" "$@"
+' '''
+# -*- coding: utf-8 -*-
+import re
+import sys
+from wheel._commands import main
+if __name__ == '__main__':
+    sys.argv[0] = re.sub(r'(-script\.pyw|\.exe)?$', '', sys.argv[0])
+    sys.exit(main())
