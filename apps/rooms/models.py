@@ -21,7 +21,7 @@ class Room(models.Model):
     description = models.TextField(null=True, blank=True)
     img_upload = FileUpload('images', 'room')  
     # main_img = models.ImageField(upload_to=img_upload.upload_to, null=True, blank=True)
-    main_image =models.URLField()
+    main_img =models.URLField()
     price = models.PositiveBigIntegerField()
     add_percentage = models.IntegerField(blank=True, default=0) 
     room_styles = models.ForeignKey(roomStyles, on_delete=models.SET_NULL, null=True)
