@@ -13,13 +13,15 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 # See https://docs.djangoproject.com/en/4.2/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = 'django-insecure-i9f=2nwcs^7kqold3c9&e&aoavc=ktwl2&r3613*n#)4k^!i_2'
-
+SECRET_KEY = os.environ.get("SECRET_KEY")
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ['127.0.0.1', 'localhost','gotrip.api.rashin-web-dev.com', 'http://127.0.0.1:8000/','http://gotrip.api.rashin-web-dev.com/']
-
+# ALLOWED_HOSTS = ['127.0.0.1', 'localhost','gotrip.api.rashin-web-dev.com', 'http://127.0.0.1:8000/','http://gotrip.api.rashin-web-dev.com/']
+ALLOWED_HOSTS = os.environ.get(
+    "ALLOWED_HOSTS",
+    ""
+).split(",")
 
 # Application definition
 
@@ -49,6 +51,7 @@ INSTALLED_APPS = [
 MIDDLEWARE = [
     'corsheaders.middleware.CorsMiddleware',
     'django.middleware.security.SecurityMiddleware',
+    'whitenoise.middleware.WhiteNoiseMiddleware',
     'django.contrib.sessions.middleware.SessionMiddleware',
     'django.middleware.common.CommonMiddleware',
     'django.middleware.csrf.CsrfViewMiddleware',
@@ -103,54 +106,25 @@ SESSION_COOKIE_SECURE = False
 
 
 # DATABASES = {
-#     'default': {
-#         'ENGINE': 'django.db.backends.postgresql_psycopg2',
-#         # 'NAME': 'dbreservation',
-#         'NAME': 'dbhotel',
-#         'USER': 'postgres',
-#         'PASSWORD': '882807r',
-#         'HOST': '127.0.0.1',
-#         'PORT': '5432',
+#         'default': {
+#             'ENGINE': 'django.db.backends.mysql',
+#             'NAME': 'gotrip',
+#             'USER': 'rashin3',
+#             'PASSWORD': 'Rashin@12345',
+#             'HOST': '127.0.0.1',  # MUST BE 127.0.0.1, NOT 'localhost'
+#             'PORT': '3306',
+#         }
 #     }
-# }
-# DATABASES = {
-#     'default': {
-#         'ENGINE': 'django.db.backends.postgresql_psycopg2',
-#         # 'NAME': 'dbreservation',
-#         'NAME': 'gotripdb',
-#         'USER': 'root',
-#         'PASSWORD': 'WoJSvJ2XtrAHk8G937EsDKJt',
-#         'HOST': 'gotripdb',
-#         'PORT': '5432',
-#     }
-# }
 
 
-# DATABASES={
-#     'default':dj_database_url.config(default=os.environ.get('DATABASE_URL'))
-# }
-# DATABASES = {
-#     'default': {
-#         'ENGINE': 'mysql.connector.django',
-#         'NAME': 'cp60008_gotrip',
-#         'USER': 'cp60008_usergotrip',
-#         'PASSWORD': 'eMY!n}r}W-5t',
-#         'HOST': 'localhost',
-#         'PORT': '3306',
-#         'OPTIONS': {'init_command': "SET sql_mode='STRICT_TRANS_TABLES'" ,"use_pure": True},
-#     }
-# }
+
+import dj_database_url
+
 DATABASES = {
-        'default': {
-            'ENGINE': 'django.db.backends.mysql',
-            'NAME': 'gotrip',
-            'USER': 'rashin3',
-            'PASSWORD': 'Rashin@12345',
-            'HOST': '127.0.0.1',  # MUST BE 127.0.0.1, NOT 'localhost'
-            'PORT': '3306',
-        }
-    }
-
+    "default": dj_database_url.config(
+        default=os.environ.get("DATABASE_URL")
+    )
+}
 
 
 # CORS HEADERS
@@ -279,8 +253,8 @@ EMAIL_HOST = 'smtp.gmail.com'
 EMAIL_USE_TLS = True
 EMAIL_PORT = 587
 EMAIL_HOST_USER = 'resale.latify@gmail.com'
-EMAIL_HOST_PASSWORD = 'pbjcfsigymhtpdyh'
-# EMAIL_HOST_PASSWORD = 'vwixyjfyoerippsr'
+
+EMAIL_HOST_PASSWORD = os.environ.get("EMAIL_HOST_PASSWORD")
 
 
 AUTH_USER_MODEL = 'accounts.CustomUser'

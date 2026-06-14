@@ -8,7 +8,8 @@ from files import FileUpload
 class Owner(models.Model):
     owner = models.ForeignKey(CustomUser, on_delete=models.CASCADE) 
     img_upload = FileUpload('images', 'owner')  
-    main_image = models.ImageField(upload_to=img_upload.upload_to, null=True, blank=True)
+    # main_image = models.ImageField(upload_to=img_upload.upload_to, null=True, blank=True)
+    main_image =models.URLField()
     is_active = models.BooleanField(default=True)       
     slug = models.SlugField(max_length=30, verbose_name='slug', unique=True)
 
@@ -20,7 +21,8 @@ class Hotel(models.Model):
     owner = models.ForeignKey(Owner, on_delete=models.CASCADE) 
     name = models.CharField(max_length=100)  
     img_upload = FileUpload('images', 'hotel_banner')  
-    main_image = models.ImageField(upload_to=img_upload.upload_to, null=True, blank=True)
+    # main_image = models.ImageField(upload_to=img_upload.upload_to, null=True, blank=True)
+    main_image =models.URLField()
     is_active = models.BooleanField(default=True)       # list can be deactive
     slug = models.SlugField(max_length=30, verbose_name='slug', unique=True)
     
@@ -32,7 +34,8 @@ class Hotel(models.Model):
 class Restaurant(models.Model): 
     name = models.CharField(max_length=100)  
     img_upload = FileUpload('images', 'restaurant_banner')  
-    main_image = models.ImageField(upload_to=img_upload.upload_to, null=True, blank=True)
+    # main_image = models.ImageField(upload_to=img_upload.upload_to, null=True, blank=True)
+    main_image =models.URLField()
     is_active = models.BooleanField(default=True)       
     slug = models.SlugField(max_length=30, verbose_name='slug', unique=True)
     
@@ -52,7 +55,8 @@ class Section(models.Model):
 class Gallery(models.Model):
     section = models.ForeignKey(Section, on_delete=models.CASCADE) 
     img_upload = FileUpload('images', 'gallery')  
-    image = models.ImageField(upload_to=img_upload.upload_to, null=True, blank=True)
+    # image = models.ImageField(upload_to=img_upload.upload_to, null=True, blank=True)
+    image =models.URLField()
     is_active = models.BooleanField(default=True)       
     slug = models.SlugField(max_length=30, verbose_name='slug')
 

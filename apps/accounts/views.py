@@ -13,6 +13,34 @@ from apps.foods.models import FoodOrder
 from apps.rooms.models import RoomReservation
 from rest_framework.decorators import api_view
 
+# apps/accounts/views_health.py
+
+from django.http import JsonResponse
+from django.db import connection
+from django.conf import settings
+
+
+def health(request):
+    
+    try:
+        with connection.cursor() as cursor:
+            cursor.execute("SELECT NOW();")
+            db_time = cursor.fetchone()[0]
+
+        return JsonResponse({
+            "status": "healthy",
+            "database": "ok",
+            "db_time": str(db_time),
+            "debug": settings.DEBUG,
+            "time": datetime.utcnow().isoformat()
+        })
+
+    except Exception as e:
+        return JsonResponse({
+            "status": "unhealthy",
+            "error": str(e)
+        }, status=500)
+
 
 
 
