@@ -13,8 +13,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 # See https://docs.djangoproject.com/en/4.2/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = 'django-insecure-i9f=2nwcs^7kqold3c9&e&aoavc=ktwl2&r3613*n#)4k^!i_2'
-
+SECRET_KEY = os.environ.get("SECRET_KEY")
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
@@ -106,44 +105,6 @@ CSRF_TRUSTED_ORIGINS = ['http://*.rashin-web-dev.com', 'http://*.localhost:3000'
 SESSION_COOKIE_SECURE = False
 
 
-# DATABASES = {
-#     'default': {
-#         'ENGINE': 'django.db.backends.postgresql_psycopg2',
-#         # 'NAME': 'dbreservation',
-#         'NAME': 'dbhotel',
-#         'USER': 'postgres',
-#         'PASSWORD': '882807r',
-#         'HOST': '127.0.0.1',
-#         'PORT': '5432',
-#     }
-# }
-# DATABASES = {
-#     'default': {
-#         'ENGINE': 'django.db.backends.postgresql_psycopg2',
-#         # 'NAME': 'dbreservation',
-#         'NAME': 'gotripdb',
-#         'USER': 'root',
-#         'PASSWORD': 'WoJSvJ2XtrAHk8G937EsDKJt',
-#         'HOST': 'gotripdb',
-#         'PORT': '5432',
-#     }
-# }
-
-
-# DATABASES={
-#     'default':dj_database_url.config(default=os.environ.get('DATABASE_URL'))
-# }
-# DATABASES = {
-#     'default': {
-#         'ENGINE': 'mysql.connector.django',
-#         'NAME': 'cp60008_gotrip',
-#         'USER': 'cp60008_usergotrip',
-#         'PASSWORD': 'eMY!n}r}W-5t',
-#         'HOST': 'localhost',
-#         'PORT': '3306',
-#         'OPTIONS': {'init_command': "SET sql_mode='STRICT_TRANS_TABLES'" ,"use_pure": True},
-#     }
-# }
 # DATABASES = {
 #         'default': {
 #             'ENGINE': 'django.db.backends.mysql',
@@ -292,8 +253,8 @@ EMAIL_HOST = 'smtp.gmail.com'
 EMAIL_USE_TLS = True
 EMAIL_PORT = 587
 EMAIL_HOST_USER = 'resale.latify@gmail.com'
-EMAIL_HOST_PASSWORD = 'pbjcfsigymhtpdyh'
-# EMAIL_HOST_PASSWORD = 'vwixyjfyoerippsr'
+
+EMAIL_HOST_PASSWORD = os.environ.get("EMAIL_HOST_PASSWORD")
 
 
 AUTH_USER_MODEL = 'accounts.CustomUser'
